@@ -1,0 +1,92 @@
+############################
+### Maven / Java (global) ###
+############################
+
+# Maven target directories (во всех подпроектах)
+**/target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Maven wrapper
+!.mvn/wrapper/maven-wrapper.jar
+
+# Kotlin
+.kotlin
+
+
+############################
+### IntelliJ IDEA (global) ###
+############################
+
+# IDEA project files
+**/.idea/
+**/*.iml
+**/*.ipr
+**/*.iws
+
+# Но можно оставить код-стайл, если нужно
+# !**/.idea/codeStyles/
+
+############################
+### Eclipse ###
+############################
+
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+
+############################
+### NetBeans ###
+############################
+
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+
+############################
+### VS Code ###
+############################
+
+.vscode/
+
+
+############################
+### OS files ###
+############################
+
+.DS_Store
+Thumbs.db
+
+
+############################
+### Logs ###
+############################
+
+*.log
+
+
+############################
+### Environment files ###
+############################
+
+.env
+.env.*
+
+
+############################
+### multilingualE5base ###
+############################
+
+# Игнорировать всю директорию модели
+multilingualE5base/
